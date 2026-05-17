@@ -1,0 +1,39 @@
+name: bella_ciao_shopping
+description: Bella Ciao Restaurant Shopping List App
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1
+  pdf: ^3.10.8
+  printing: ^5.12.0
+  path_provider: ^2.1.2
+  share_plus: ^7.2.2
+  uuid: ^4.3.3
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10+1
+  intl: ^0.19.0
+  image_picker: ^1.1.2        # Gallery / camera image picking
+  flutter_staggered_animations: ^1.1.1
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/inventory_icon.jpeg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets\
